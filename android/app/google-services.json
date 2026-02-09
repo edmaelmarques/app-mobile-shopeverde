@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "176604373600",
+    "project_id": "shopverde",
+    "storage_bucket": "shopverde.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:176604373600:android:bfc570044dcc673eb7d905",
+        "android_client_info": {
+          "package_name": "com.shopverde"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "176604373600-rg278vcicpsusd2l6cpa7i3bo1psnai0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB08Mko9DhKqWWSWBC4m3EFxk1PeTCii6k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "176604373600-rg278vcicpsusd2l6cpa7i3bo1psnai0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
