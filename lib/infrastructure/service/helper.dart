@@ -57,25 +57,13 @@ abstract class AppHelpers {
   }
 
   static String errorHandler(e, {String? statusCode}) {
-    try {
-      if (e is DioException) {
-        final response = e.response;
-        if (response?.data != null && response!.data is Map) {
-          final data = response.data;
-          if (data["message"] == "Bad request." &&
-              data["params"] != null &&
-              data["params"] is Map) {
-            return (data["params"] as Map).values.first[0].toString();
-          }
-          if (data["message"] != null) {
-            return data["message"].toString();
-          }
-        }
-      }
-      return e.toString();
-    } catch (s) {
-      return e.toString();
-    }
+    return (e.runtimeType == DioException)
+        ? ((e as DioException).response?.data["message"] == "Bad request."
+            ? e.response?.data["params"] != null
+                ? (e.response?.data["params"] as Map).values.first[0]
+                : e.response?.data["message"]
+            : e.response?.data["message"])
+        : e.toString();
   }
 
   static bool getHourFormat24() {
